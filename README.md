@@ -20,11 +20,9 @@ Antes de qualquer compromisso, montamos uma **prévia com a marca do cliente** p
 2. **Ajustes.** O cliente acompanha cada versão por um link e diz o que mudar.
 3. **No ar.** Site publicado com domínio próprio, pronto para computador e celular.
 
-## O que você encontra aqui
+## Veja nosso trabalho
 
-| Repositório | O que é |
-|---|---|
-| [`kynesia-web`](https://github.com/kynesiaweb-cpu/kynesia-web) | O site da Kynesia e a galeria de modelos |
+Na [galeria de modelos](https://kynesiaweb.netlify.app/modelos/) há 66 sites de exemplo, separados por segmento.
 
 <p align="center">
   <a href="https://kynesiaweb.netlify.app/modelos/"><img src="assets/galeria.jpg" alt="Galeria de modelos da Kynesia Web" width="760"></a>
